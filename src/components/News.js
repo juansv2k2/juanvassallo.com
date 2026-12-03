@@ -8,6 +8,14 @@ function News({ newsItems }) {
   // Default news items (no need for manual IDs)
   const defaultNews = [
     {
+      date: "2026-12-03",
+      title:
+        "Consultant for Beethoven27 – the Beethoven AI project (imec / Ghent University)",
+      content:
+        "I am working as a technical consultant for Beethoven AI (Beethoven27), a project by imec and Ghent University (IPEM) in collaboration with pianist Kit Armstrong, aiming at a live-performed, ever-changing Beethoven piano concerto with orchestra. I am adapting my NeuralConstraints/Gecode solver, a constraint-based system for polyphonic music, to generate playable orchestral scores from Beethoven's sketches.",
+      link: "https://www.beethoven27.com/",
+    },
+    {
       date: "2026-10-31",
       title: "London Premiere of 'Frecuencia 76' by Késia Decoté",
       content:
@@ -29,7 +37,7 @@ function News({ newsItems }) {
         "Selected as a composer to participate in the International Composition Institute of Thailand (ICIT) 2026 ",
       content:
         "I have been selected as a composer to participate in the International Composition Institute of Thailand (ICIT) 2026. The program includes workshops, lectures, and performances of new works by international composers. My new piece 'Mimnio Athesa Eioioio' will be premiered during the festival IntAct 2026 in Bangkok, Thailand, on December 19, 2026.",
-      link: "https://www.instagram.com/p/Da-iVMRyAFE/",
+      link: "https://www.tacetiensemble.com/",
     },
     {
       date: "2026-07-01",
