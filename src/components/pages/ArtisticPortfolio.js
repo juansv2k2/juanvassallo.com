@@ -78,8 +78,13 @@ function ArtisticPortfolio() {
               />
               <Composition
                 title="Pu Werken (The Messengers)"
-                vid="vEG6J0FDaV0"
+                vid="4xumif5RiMg"
                 text="Tore Eide Bordal, piano; Juan S. Vassallo, electronics; narrated texts by Javier Villalba"
+              />
+              <Composition
+                title="Frecuencia 76 – A memorial work marking the beginning of the last military dictatorship in Argentina"
+                vid="nBEjr2DfVlo"
+                text="Késia Decoté, piano; Juan S. Vassallo, electronics"
               />
               <Composition
                 title="Versificator - Render 3"
